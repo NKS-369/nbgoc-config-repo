@@ -29,11 +29,10 @@ spring:
             client-id: ${GITHUB_CLIENT_ID}
             client-secret: ${GITHUB_CLIENT_SECRET}
             scope: read:user, user:email
-
-  app:
-    jwt:
-      # 256-bit Base64 secret key for signing your app's JWTs
-      secret: "bXlTdXBlclNlY3JldEtleUZvclNwcmluZ0Jvb3RKd3RTc29BdXRoMjU2Qml0cw=="
-      expiration-ms: 86400000 # 24 hours
-    oauth2:
-      authorized-redirect-uri: "http://localhost:3000/oauth2/callback"
+app:
+  jwt:
+    # 256-bit Base64 secret key for signing your app's JWTs
+    secret: "bXlTdXBlclNlY3JldEtleUZvclNwcmluZ0Jvb3RKd3RTc29BdXRoMjU2Qml0cw=="
+    expiration-ms: 86400000 # 24 hours
+  oauth2:
+    authorized-redirect-uri: "http://localhost:3000/oauth2/callback"
