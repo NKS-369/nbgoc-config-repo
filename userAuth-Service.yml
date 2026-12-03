@@ -5,7 +5,7 @@ spring:
   jpa:
     database-platform: org.hibernate.dialect.MySQLDialect
   datasource:
-    url: jdbc:mysql://localhost:3306/nbgoc_user_auth_service?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    url: jdbc:mysql://localhost:3306/nbgoc_user_auth_service?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
     username: root
     password: Welcome123$
     driver-class-name: com.mysql.cj.jdbc.Driver
